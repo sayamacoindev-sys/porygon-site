@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+}
+
+.hero {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  color: white;
+  text-align: center;
+  background: rgba(0,0,0,0.4);
+  padding: 40px;
+  border-radius: 10px;
+}
+.content h1 {
+  font-size: 64px;
+  letter-spacing: 4px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+.content p {
+  margin-top: 20px;
+  opacity: 0.85;
+}
+.content {
+  animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
